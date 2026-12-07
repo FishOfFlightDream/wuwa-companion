@@ -1,0 +1,20 @@
+wuwa-companion - 鸣潮数据看板
+Copyright (C) 2026 wuwa-companion contributors
+
+This project is licensed under the GNU Affero General Public License v3.0
+(AGPL-3.0-only). See LICENSE for the full text.
+
+This project is an unofficial, non-commercial tool for Wuthering Waves.
+It is not affiliated with, endorsed by, or connected to Kuro Games.
+
+Third-party components and data sources:
+- Kuro-API-Collection by TomyJan - MPL-2.0
+  https://github.com/TomyJan/Kuro-API-Collection
+- waves-plugin by erzaozi - AGPL-3.0
+  https://github.com/erzaozi/waves-plugin
+- Wuthering Waves in-game guide site data (guide-server.aki-game.com),
+  provided by Kuro Games. All rights to the game data remain with Kuro Games.
+
+AGPL-3.0 note: if you modify this project and make it available to users over
+a network, section 13 requires you to offer those users the corresponding
+source of your modified version. Personal/private use does not trigger this.
